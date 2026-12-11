@@ -1,0 +1,42 @@
+# ---- 本地配置与密钥（绝不入库）----
+**/data/
+**/.local-*.yaml
+**/.config.yaml
+**/.mcp-*.cfg
+**/*.env
+**/.env*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# ---- 运行时产物 ----
+**/logs/
+**/tmp/
+*.log
+**/models/
+*.sqlite
+*.sqlite3
+*.db
+
+# ---- ESP-IDF 构建产物 ----
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+*.bin
+*.elf
+*.map
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

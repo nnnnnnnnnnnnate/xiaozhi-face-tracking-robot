@@ -1,0 +1,17 @@
+# ---- 本地配置/密钥：绝不入库 ----
+**/data/
+**/.local-*.yaml
+**/.config.yaml
+**/.mcp-*.cfg
+**/*.env
+**/.env*
+*.env
+
+# ---- 运行时与模型产物 ----
+**/models/
+**/tmp/
+**/logs/
+**/logs_run.log
+**/__pycache__/
+*.log
+*.pyc
